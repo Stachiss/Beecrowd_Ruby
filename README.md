@@ -1,3 +1,5 @@
+# Beecrowd — Exercícios em Ruby
+
 Repositório dedicado à resolução de exercícios da plataforma
 [Beecrowd](https://beecrowd.com/) utilizando a linguagem Ruby.
 
