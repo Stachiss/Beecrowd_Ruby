@@ -1,5 +1,5 @@
 valor_total = gets.chomp.to_f
-valor_aux = (valor_total * 100).to_i
+valor_aux = (valor_total * 100).round
 
 notas = [0, 0, 0, 0, 0, 0, 0]
 moedas = [0, 0, 0, 0, 0, 0]
