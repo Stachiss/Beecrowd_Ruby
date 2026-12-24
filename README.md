@@ -24,19 +24,8 @@ em lógica de programação e algoritmos.
 ## Organização
 
 Cada arquivo corresponde a um exercício individual,
-identificado pelo número do problema na plataforma.
+identificado pelo número e título do problema na plataforma.
 
-| Exercício | Descrição |
-|-----------|-----------|
-| 1000 | Hello World |
-| 1002 | Área do Círculo |
-| 1015 | Distância Entre Dois Pontos |
-| 1018 | Cédulas |
-| 1021 | Notas e Moedas |
-| 1036 | Fórmula de Bhaskara |
-| 1040 | Média 3 |
-| 1045 | Tipos de Triângulos |
-| 1047 | Tempo de Jogo com Minutos |
 
 ## Tecnologias
 
